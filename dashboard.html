@@ -9,17 +9,22 @@
     <link rel="stylesheet" href="css/modern.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-</head>
+    <script>
+        // Anti-flash theme restore (runs before first paint)
+        (function() {
+            var saved = localStorage.getItem('spms-theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.classList.add('dark-theme');
+            }
+        })();
+    </script></head>
 <body>
     <!-- Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">🎓 SPMS</div>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="index.html" id="logoutBtn">Logout</a></li>
-            </ul>
+            <div class="logo">SPMS<span> / STUDENT OS</span></div>
+            <ul class="nav-menu"></ul>
         </div>
     </nav>
 

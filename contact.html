@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,7 +8,16 @@
     <link rel="stylesheet" href="css/auth.css">
     <link rel="stylesheet" href="css/modern.css">
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
+    <script>
+        // Anti-flash theme restore (runs before first paint)
+        (function() {
+            var saved = localStorage.getItem('spms-theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.classList.add('dark-theme');
+            }
+        })();
+    </script></head>
 <body>
     <nav class="navbar">
         <div class="nav-container">

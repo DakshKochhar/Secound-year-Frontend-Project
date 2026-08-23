@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
     --ink: #102042;
@@ -18,7 +18,7 @@
     --glass-border: var(--line);
 }
 
-body.dark-theme {
+body.dark-theme, html.dark-theme body {
     --ink: #f4f5ff;
     --muted: #aeb7cf;
     --canvas: #101225;

@@ -1,4 +1,4 @@
-// =====================================================
+﻿// =====================================================
 // MAIN SCRIPT FILE
 // Handles general functionality across all pages
 // =====================================================
@@ -30,9 +30,10 @@ window.addEventListener('load', function() {
 
 // Persistent light/dark theme control, injected in every shared navigation bar.
 document.addEventListener('DOMContentLoaded', function () {
-    const savedTheme = localStorage.getItem('spms-theme');
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) document.body.classList.add('dark-theme');
+    // Sync dark-theme from <html> (set by inline anti-flash script) to <body>
+    if (document.documentElement.classList.contains('dark-theme')) {
+        document.body.classList.add('dark-theme');
+    }
 
     const nav = document.querySelector('.nav-container') || document.querySelector('nav');
     if (!nav || document.querySelector('.theme-toggle')) return;
@@ -49,8 +50,10 @@ document.addEventListener('DOMContentLoaded', function () {
         toggle.title = toggle.getAttribute('aria-label');
     }
     toggle.addEventListener('click', function () {
-        document.body.classList.toggle('dark-theme');
-        localStorage.setItem('spms-theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
+        var isDark = document.body.classList.toggle('dark-theme');
+        // Keep <html> in sync so the anti-flash CSS rule stays accurate
+        document.documentElement.classList.toggle('dark-theme', isDark);
+        localStorage.setItem('spms-theme', isDark ? 'dark' : 'light');
         updateThemeButton();
         document.dispatchEvent(new Event('spms-themechange'));
     });

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,7 +7,16 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/modern.css">
-</head>
+    <script>
+        // Anti-flash theme restore (runs before first paint)
+        (function() {
+            var saved = localStorage.getItem('spms-theme');
+            var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (saved === 'dark' || (!saved && prefersDark)) {
+                document.documentElement.classList.add('dark-theme');
+            }
+        })();
+    </script></head>
 <body>
     <!-- ================= NAVBAR ================= -->
     <!-- Navigation bar present on all pages for easy navigation -->
