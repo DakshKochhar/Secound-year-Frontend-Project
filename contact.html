@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Student Profile Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/modern.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SPMS<span> / STUDENT OS</span></div>
+            <ul class="nav-menu"></ul>
+        </div>
+    </nav>
+
+    <main class="auth-main">
+        <section class="contact-layout">
+            <div class="contact-intro animate-[float_6s_ease-in-out_infinite] motion-reduce:animate-none">
+                <span class="eyebrow">LET'S TALK</span>
+                <h1>Have a question?<br><em>We’re all ears.</em></h1>
+                <p>Need help with student records, access, or the dashboard? Send us a message and we’ll point you in the right direction.</p>
+                <img class="contact-support-image" src="assets/contact-support-student.png" alt="Student support representative ready to help at a campus desk">
+                <div class="contact-detail"><span>EMAIL US</span><a href="mailto:hello@spms.edu">hello@spms.edu</a></div>
+                <div class="contact-detail"><span>SUPPORT HOURS</span><strong>Mon–Fri · 9:00–17:00</strong></div>
+            </div>
+            <section class="auth-card contact-card" aria-labelledby="contactTitle">
+                <h2 id="contactTitle" class="auth-title">Send a message</h2>
+                <p class="auth-subtitle">We usually reply within one working day.</p>
+                <form id="contactForm" class="auth-form">
+                    <div class="form-group"><label for="contactName" class="form-label">Your name</label><input id="contactName" class="form-input" type="text" placeholder="Enter your name" required></div>
+                    <div class="form-group"><label for="contactEmail" class="form-label">Email address</label><input id="contactEmail" class="form-input" type="email" placeholder="you@example.com" required></div>
+                    <div class="form-group"><label for="contactSubject" class="form-label">What can we help with?</label><select id="contactSubject" class="form-input" required><option value="">Choose a topic</option><option>Student records</option><option>Account access</option><option>Dashboard analytics</option><option>Something else</option></select></div>
+                    <div class="form-group"><label for="contactMessage" class="form-label">Message</label><textarea id="contactMessage" class="form-input form-textarea" rows="5" placeholder="Tell us a little more…" required></textarea></div>
+                    <div id="contactMessageContainer" class="message-container" role="status"></div>
+                    <button class="auth-btn" type="submit">Send message <span aria-hidden="true">→</span></button>
+                </form>
+            </section>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand Info -->
+                <div class="footer-col footer-col-brand">
+                    <div class="footer-logo">SPMS<span>/ STUDENT OS</span></div>
+                    <p class="footer-tagline">
+                        Next-generation student profile management system engineered for high-speed record administration, modern analytics, and secure campus workflows.
+                    </p>
+                    <div class="footer-status-pill">
+                        <span class="status-dot"></span>
+                        <span>Systems Operational</span>
+                    </div>
+                </div>
+
+                <!-- Column 2: Navigation Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home Overview</a></li>
+                        <li><a href="about.html">About System</a></li>
+                        <li><a href="contact.html">Support &amp; Inquiries</a></li>
+                        <li><a href="dashboard.html">Admin Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Quick Records Management -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Workspace</h4>
+                    <ul class="footer-links">
+                        <li><a href="viewStudents.html">Student Directory</a></li>
+                        <li><a href="addStudent.html">Add New Student</a></li>
+                        <li><a href="login.html">Portal Login</a></li>
+                        <li><a href="signup.html">Create Account</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Community & Social Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">Stay Connected</h4>
+                    <p class="footer-subtext">Follow our development updates and student tech community.</p>
+                    <div class="footer-social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X (Twitter)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Discord">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2026 Student Profile Management System. All rights reserved.
+                </div>
+                <div class="footer-meta-links">
+                    <a href="about.html">Privacy</a>
+                    <span class="meta-dot">&bull;</span>
+                    <a href="about.html">Terms</a>
+                    <span class="meta-dot">&bull;</span>
+                    <a href="contact.html">Security</a>
+                    <span class="meta-dot">&bull;</span>
+                    <span class="version-badge">v2.4.0 Live</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
