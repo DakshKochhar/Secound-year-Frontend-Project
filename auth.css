@@ -1,0 +1,427 @@
+/* =====================================================
+   AUTHENTICATION PAGES CSS
+   Styles for signup, login, and about pages
+   ===================================================== */
+
+/* Auth Main Container */
+.auth-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Auth Container */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+
+/* Auth Card */
+.auth-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    padding: 50px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Auth Title */
+.auth-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text);
+    text-align: center;
+}
+
+/* Auth Subtitle */
+.auth-subtitle {
+    font-size: 16px;
+    color: #dbeafe;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Auth Form */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Form Group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Form Label */
+.form-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+}
+
+/* Form Input */
+.form-input {
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--secondary);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+}
+
+/* Form Input Placeholder */
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Form Textarea */
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Error Message */
+.error-message {
+    font-size: 12px;
+    color: #ff6b6b;
+    min-height: 18px;
+    display: block;
+}
+
+/* Message Container */
+.message-container {
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+}
+
+.message-container.success {
+    display: block;
+    background: rgba(52, 211, 153, 0.2);
+    border: 1px solid #34d399;
+    color: #34d399;
+}
+
+.message-container.error {
+    display: block;
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid #ef4444;
+    color: #ef4444;
+}
+
+/* Auth Button */
+.auth-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 10px;
+}
+
+.auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.auth-btn:active {
+    transform: translateY(0);
+}
+
+/* Auth Footer */
+.auth-footer {
+    text-align: center;
+    color: #dbeafe;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Auth Link */
+.auth-link {
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.auth-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* =====================================================
+   ABOUT PAGE STYLES
+   ===================================================== */
+
+/* About Header */
+.about-header {
+    text-align: center;
+    margin-bottom: 50px;
+    animation: slideInDown 0.6s ease;
+}
+
+.page-title-large {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.page-subtitle-large {
+    font-size: 18px;
+    color: #dbeafe;
+}
+
+/* About Container */
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* About Card */
+.about-card {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    transition: all 0.3s ease;
+    animation: slideInUp 0.6s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    border-color: var(--secondary);
+}
+
+/* About Icon */
+.about-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* About Title */
+.about-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+/* About Text */
+.about-text {
+    font-size: 14px;
+    color: #dbeafe;
+    line-height: 1.8;
+}
+
+/* About CTA */
+.about-cta {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 50px 40px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cta-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.cta-subtitle {
+    font-size: 16px;
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   ===================================================== */
+
+/* Tablet Devices */
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 40px 30px;
+    }
+
+    .auth-title {
+        font-size: 28px;
+    }
+
+    .page-title-large {
+        font-size: 36px;
+    }
+
+    .about-container {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .about-cta {
+        padding: 40px 25px;
+    }
+
+    .cta-title {
+        font-size: 28px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    .auth-main {
+        margin: 20px auto;
+    }
+
+    .auth-container {
+        min-height: auto;
+    }
+
+    .auth-card {
+        padding: 30px 20px;
+    }
+
+    .auth-title {
+        font-size: 24px;
+    }
+
+    .auth-subtitle {
+        font-size: 14px;
+    }
+
+    .form-input {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .auth-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .auth-footer {
+        font-size: 12px;
+    }
+
+    .page-title-large {
+        font-size: 28px;
+    }
+
+    .page-subtitle-large {
+        font-size: 14px;
+    }
+
+    .about-header {
+        margin-bottom: 30px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .about-card {
+        padding: 25px 15px;
+    }
+
+    .about-icon {
+        font-size: 40px;
+    }
+
+    .about-title {
+        font-size: 18px;
+    }
+
+    .about-text {
+        font-size: 13px;
+    }
+
+    .about-cta {
+        padding: 30px 20px;
+        margin-top: 30px;
+    }
+
+    .cta-title {
+        font-size: 22px;
+    }
+
+    .cta-subtitle {
+        font-size: 14px;
+    }
+
+    .cta-buttons {
+        gap: 10px;
+    }
+}
+
+/* Animations */
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
