@@ -2,7 +2,7 @@
 
 > A modern, fast, and responsive web application engineered for managing student records, academic tracking, and campus workflows.
 
-🔗 **Live Demo:** [https://fee-project-akc12.vercel.app/](https://fee-project-akc12.vercel.app/)
+🔗 **Live Demo:** [https://secound-year-frontend-project.vercel.app](https://secound-year-frontend-project.vercel.app?_vercel_share=3eiqWbsCgsmfixDTTPFI27wbyFIl9CAh)
 
 ---
 
@@ -43,7 +43,7 @@
 - **Frontend**: Semantic HTML5, Vanilla JavaScript (ES6+)
 - **Styling**: Vanilla CSS3 (Custom Properties / Design Tokens, Grid, Flexbox, Glassmorphism, Responsive Media Queries)
 - **Data Persistence**: Browser `localStorage` and `sessionStorage`
-- **Deployment**: [Vercel](https://fee-project-akc12.vercel.app/)
+- **Deployment**: [Vercel](https://secound-year-frontend-project.vercel.app?_vercel_share=3eiqWbsCgsmfixDTTPFI27wbyFIl9CAh)
 
 ---
 
@@ -107,4 +107,4 @@ FEE-Team-Project/
 ## 📄 License & Credits
 
 © 2026 **Student Profile Management System**. All rights reserved.  
-Live deployment hosted on [Vercel](https://fee-project-akc12.vercel.app/).
+Live deployment hosted on [Vercel](https://secound-year-frontend-project.vercel.app?_vercel_share=3eiqWbsCgsmfixDTTPFI27wbyFIl9CAh).
